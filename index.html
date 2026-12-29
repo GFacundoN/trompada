@@ -10,9 +10,10 @@
 <title>Trompada</title>
 <script>window.ponerTema = (t) => { const o = t === 'oscuro' || t !== 'claro' && matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.dataset.tema = o ? 'oscuro' : 'claro'; document.querySelector('meta[name=theme-color]').content = o ? '#401b24' : '#dfeaf5'; return o; };
 try { ponerTema(JSON.parse(localStorage.getItem('trompada-1'))?.ajustes?.tema); } catch { ponerTema(); }</script>
+<script>window.cargar = (p) => { const b = document.querySelector('#avance i'); if (b) b.style.transform = `scaleX(${p})`; };</script>
 <script>addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); window.pedidoInstalar = e; });</script>
-  <script type="module" crossorigin src="./assets/index-8ESz9XEc.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BNg4jjqE.css">
+  <script type="module" crossorigin src="./assets/index-v6L-AeBi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-OUtWM-gn.css">
 </head>
 <body class="cargando" data-pantalla="inicio">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
@@ -94,9 +95,9 @@ try { ponerTema(JSON.parse(localStorage.getItem('trompada-1'))?.ajustes?.tema); 
   <div id="ap-fin" hidden></div><p id="ap-texto" role="status"></p><div class="ap-botones"><button class="principal" id="ap-listo" hidden></button><button class="segundo" id="ap-otro" hidden></button></div>
   <button class="redondo" id="ap-cerrar" aria-label="Cerrar" hidden><svg class="ico" viewBox="0 0 24 24"><use href="#i-cerrar"/></svg></button><button class="redondo" id="ap-saltar" aria-label="Saltar al resultado" hidden><svg class="ico" viewBox="0 0 24 24"><use href="#i-saltar"/></svg></button><div class="destello"></div></section>
 <div id="premios" role="status"></div>
-<button id="entrada" hidden><i class="en-foto" aria-hidden="true"></i><b>Trompada</b><img alt="" id="en-foto"><span>Tocá para empezar</span></button>
+<button id="entrada" class="espera"><i class="en-foto" aria-hidden="true"></i><b>Trompada</b><img alt="" id="en-foto" hidden><span>Tocá para empezar</span><i id="avance" aria-hidden="true"><i></i></i></button>
 <button class="en-inst" data-instalar hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg>Instalar</button>
-<div id="velo" class="visible"><svg class="puntos" viewBox="0 0 40 40" role="img" aria-label="Cargando"><circle cx="20" cy="20" r="15" pathLength="10" stroke-dasharray="0 1" stroke-linecap="round"/></svg></div>
+<div id="velo"><svg class="puntos" viewBox="0 0 40 40" role="img" aria-label="Cargando"><circle cx="20" cy="20" r="15" pathLength="10" stroke-dasharray="0 1" stroke-linecap="round"/></svg></div>
 <div id="aviso" role="status"></div>
 </body>
 </html>
